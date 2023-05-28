@@ -1,4 +1,6 @@
-````# El proyecto realizado está conformado por tres partes fundamentales:
+#PROYECTO_INFO
+
+##El proyecto realizado está conformado por tres partes fundamentales:
 
 1. Lectura y escritura de archivos.
 2. Manipulación de los datos almacenados para realizar funciones.
