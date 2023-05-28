@@ -4,12 +4,10 @@
 2. Manipulación de los datos almacenados para realizar funciones.
 3. Un menú por el que el usuario ingresa ciertas variables para cada opción.
 
+***
 ## Lectura y escritura de archivos.
 
-### Para este bloque se hizo uso de una cabecera personalizada llamada "funciones.h", que aglomera las funciones que fueron utilizadas para este propósito. Las funciones son:
-
-***
-
+#### Para este bloque se hizo uso de una cabecera personalizada llamada "funciones.h", que aglomera las funciones que fueron utilizadas para este propósito. Las funciones son:
 
 1. lectura: Depende de dos variables, una cadena de caracteres que corresponde al archivo que es suministrado y un entero que sirve para realizar una copia de este archivo en uno auxiliar. Esta función entrega un entero, siendo este el número de filas del archivo leído.
 
