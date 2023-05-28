@@ -1,14 +1,15 @@
-El proyecto realizado está conformado por tres partes fundamentales:
+# El proyecto realizado está conformado por tres partes fundamentales:
 
 1. Lectura y escritura de archivos.
 2. Manipulación de los datos almacenados para realizar funciones.
 3. Un menú por el que el usuario ingresa ciertas variables para cada opción.
 
-Lectura y escritura de archivos.
+## Lectura y escritura de archivos.
 
-Para este bloque se hizo uso de una cabecera personalizada llamada "funciones.h", que aglomera las funciones que fueron utilizadas para este propósito.
+### Para este bloque se hizo uso de una cabecera personalizada llamada "funciones.h", que aglomera las funciones que fueron utilizadas para este propósito. Las funciones son:
 
-Las funciones son:
+***
+
 
 1. lectura: Depende de dos variables, una cadena de caracteres que corresponde al archivo que es suministrado y un entero que sirve para realizar una copia de este archivo en uno auxiliar. Esta función entrega un entero, siendo este el número de filas del archivo leído.
 
@@ -23,4 +24,4 @@ El propósito principal de esta función es almacenar el dato de una fila y colu
 
 4. desicion: Almacena en un archivo llamado "archivo_vectores", para su posterior uso en las funciones estadísticas, una columna entera o una fila entera de datos. Hace uso de los enteros entregados por las funciones "lectura" y "seleccion_dato".
 
-5. sustitución: Depende de de las variables "texto", que es es la fila de texto en la que se realizará la sustitución, "texto_sust", que es el texto nuevo que será implementado (deberá tener un separador de archivo al inicio y al final del texto), "columna", que será la posición del texto sustituir, "separador", que es el tipo de separador del archivo , "fila_dest", que será la fila donde se realiza la sustitución, y un booleano que permite realizar continuas sustituciones al leer el archivo con la primera sustitución.
+5. sustitución: Depende de de las variables "texto", que es es la fila de texto en la que se realizará la sustitución, "texto_sust", que es el texto nuevo que será implementado (deberá tener un separador de archivo al inicio y al final del texto), "columna", que será la posición del texto sustituir, "separador", que es el tipo de separador del archivo , "fila_dest", que será la fila donde se realiza la sustitución, y un booleano que permite realizar continuas sustituciones al leer el archivo con la primera sustitución.> 
