@@ -1,5 +1,3 @@
-# PROYECTO_INFO
-
 ## El proyecto realizado está conformado por tres partes fundamentales:
 
 1. Lectura de ficheros, almacenaje de datos y escritura de archivos.
