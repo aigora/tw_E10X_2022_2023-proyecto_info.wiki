@@ -1,7 +1,7 @@
 ## El proyecto realizado está conformado por tres partes fundamentales:
 
 1. Lectura de ficheros, almacenaje de datos y escritura de archivos.
-2. Manipulación de los datos almacenados para realizar funciones.
+2. Manipulación de datos para su uso en funciones.
 3. Un menú por el que el usuario ingresa ciertas variables para cada opción.
 
 ***
